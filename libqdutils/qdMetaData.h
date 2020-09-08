@@ -111,6 +111,8 @@ typedef enum {
     UPDATE_COLOR_SPACE = 0x0400,
 } DispParamType;
 
+struct private_handle_t;
+
 int setMetaData(private_handle_t *handle, DispParamType paramType, void *param);
 
 #endif /* _QDMETADATA_H */
