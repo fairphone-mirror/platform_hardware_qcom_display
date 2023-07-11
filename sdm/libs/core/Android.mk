@@ -1,3 +1,4 @@
+ifeq ($(TARGET_HAS_PROPRIETARY_HEADERS), true)
 LOCAL_PATH := $(call my-dir)
 include $(CLEAR_VARS)
 include $(LOCAL_PATH)/../../../common.mk
@@ -49,3 +50,4 @@ ifneq ($(TARGET_IS_HEADLESS), true)
 endif
 
 include $(BUILD_SHARED_LIBRARY)
+endif

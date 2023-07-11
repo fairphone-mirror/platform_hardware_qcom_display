@@ -1,3 +1,4 @@
+ifeq ($(TARGET_HAS_PROPRIETARY_HEADERS), true)
 LOCAL_PATH := $(call my-dir)
 
 include $(LOCAL_PATH)/../common.mk
@@ -77,3 +78,4 @@ LOCAL_VINTF_FRAGMENTS         := vendor.qti.hardware.display.composer-service-lo
 endif
 
 include $(BUILD_EXECUTABLE)
+endif
