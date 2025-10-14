@@ -1,4 +1,4 @@
-ifeq ($(TARGET_HAS_PROPRIETARY_HEADERS), true)
+ifneq ($(QCPATH),)
 LOCAL_PATH := $(call my-dir)
 include $(CLEAR_VARS)
 include $(LOCAL_PATH)/../../../common.mk
